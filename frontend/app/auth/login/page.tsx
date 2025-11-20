@@ -6,6 +6,7 @@ import { zodResolver } from '@hookform/resolvers/zod';
 import { z } from 'zod';
 import { authAPI } from '../../../lib/authApi';
 import Link from 'next/link';
+import Navbar from '../../../components/Navbar';
 import { useRouter } from 'next/navigation';
 
 const loginSchema = z.object({
@@ -110,3 +111,4 @@ export default function LoginPage() {
     </div>
   );
 }
+
